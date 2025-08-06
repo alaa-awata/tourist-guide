@@ -1,0 +1,86 @@
+:root {
+  --color-bg: #f6e7cb; /* beige */
+  --color-bg-dark: #1a2238; /* dark blue */
+  --color-primary: #304674; /* lighter blue */
+  --color-secondary: #e9c46a; /* golden beige */
+  --color-accent: #3a506b; /* accent blue */
+  --color-accent2: #e76f51; /* warm accent */
+  --color-text: #f6e7cb; /* beige for text on dark */
+  --color-text-light: #1a2238; /* dark blue for text on light */
+  --color-card: #f6e7cb; /* beige */
+  --color-border: #b3b3b3; /* neutral border */
+}
+
+body, .font-sans {
+  background: var(--color-bg-dark);
+  color: var(--color-text);
+}
+
+.bg-main {
+  background: var(--color-bg-dark);
+}
+
+.text-main {
+  color: var(--color-text);
+}
+
+.text-accent {
+  color: var(--color-accent);
+}
+
+.bg-primary {
+  background: var(--color-primary);
+}
+
+.bg-secondary {
+  background: var(--color-secondary);
+}
+
+.bg-accent {
+  background: var(--color-accent);
+}
+
+.bg-card {
+  background: var(--color-card);
+}
+
+.border-main {
+  border-color: var(--color-border);
+}
+
+/* Animations (unchanged) */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideInUp {
+  from { transform: translateY(40px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes popIn {
+  0% { transform: scale(0.95); opacity: 0; }
+  80% { transform: scale(1.02); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.fade-in {
+  animation: fadeIn 0.7s cubic-bezier(0.4,0,0.2,1) both;
+}
+
+.slide-in-up {
+  animation: slideInUp 0.7s cubic-bezier(0.4,0,0.2,1) both;
+}
+
+.pop-in {
+  animation: popIn 0.4s cubic-bezier(0.4,0,0.2,1) both;
+}
+
+.animated-btn {
+  transition: transform 0.15s cubic-bezier(0.4,0,0.2,1), box-shadow 0.15s cubic-bezier(0.4,0,0.2,1);
+}
+.animated-btn:hover {
+  transform: translateY(-2px) scale(1.04);
+  box-shadow: 0 4px 16px 0 rgba(30,92,116,0.10);
+}
