@@ -159,7 +159,10 @@ This project is licensed under the ISC License.
 
 ## 👥 Authors
 
-- Your Name - Initial work
+- Alaa Awata
+- Aya Kaddoura
+- Habib Baddour
+- Balsam Abo Deeb
 
 ## 🙏 Acknowledgments
 
